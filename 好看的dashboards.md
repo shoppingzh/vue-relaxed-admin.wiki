@@ -1,1 +1,1 @@
-![](https://cdn.dribbble.com/userupload/4020681/file/original-d5e216661a2b5b777c3628b4f0261107.png?resize=450x338&vertical=center)
+![](https://cdn.dribbble.com/userupload/4020684/file/original-20da018723446c4996f79ebf976152f8.png?resize=1024x768&vertical=center)
